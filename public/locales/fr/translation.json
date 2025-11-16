@@ -1,0 +1,8 @@
+{
+  "welcome": "Bienvenue à React + Vite + i18n!",
+  "count_is": "le compte est {{count}}",
+  "edit": "Modifier",
+  "filepath": "src/App.jsx",
+  "editsave": "et enregistrer pour tester HMR",
+  "learn_more": "Cliquez sur les logos de Vite et React pour en savoir plus"
+}
